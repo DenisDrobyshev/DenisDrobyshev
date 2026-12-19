@@ -79,7 +79,7 @@ Stack: Python, FastAPI, async SQLAlchemy 2.0, Alembic, PostgreSQL, Docker, pytes
 
 - Each applied environment comes with a classical operations-research method that the trained policy is compared against. The policy beats it on five tasks and matches the optimal solution on two more.
 - Written from scratch: 32 algorithms on PyTorch (DQN and its variants, PPO, SAC, TD3, TRPO, offline, model-based, multi-agent, meta-RL), 24 environments of which 9 are applied, 12 gradient-free optimisers, one predict / learn / save / load interface and a CLI.
-- Typed and checked with mypy, CI on Python 3.9 to 3.12, published on PyPI.
+- Typed and checked with mypy, CI on Python 3.9 to 3.13, published on PyPI.
 
 Stack: Python, PyTorch, NumPy, Gymnasium, MkDocs, GitHub Actions.
 
